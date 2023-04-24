@@ -1,7 +1,10 @@
 how to print something
 
-stor [what you want it to say]
-echo
+```
+stor hello world
+echo```
+```
+$~> hello world```
 
 well done!
 
