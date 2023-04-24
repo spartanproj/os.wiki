@@ -2,9 +2,11 @@ how to print something
 
 ```
 stor hello world
-echo```
+echo
 ```
-$~> hello world```
+```
+$~> hello world
+```
 
 well done!
 
